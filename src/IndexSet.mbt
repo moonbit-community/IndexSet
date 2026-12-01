@@ -312,7 +312,7 @@ pub fn[K : Hash + Eq] T::symmetric_difference(
 ///|
 pub fn[K] T::iter(self : T[K]) -> Iter[K] {
   let mut current = self.core.head
-  Iter::new(fn() {
+  Iter(fn() {
     if current == -1 {
       None
     } else {

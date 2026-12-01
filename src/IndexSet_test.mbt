@@ -148,7 +148,7 @@ test "symmetric_difference" {
 
 ///|
 test "iter" {
-  let buf = StringBuilder(size_hint=20)
+  let buf = StringBuilder(capacity=20)
   let map = @IndexSet.of(["a", "b", "c"])
   map.iter().each(fn(e) { buf.write_string("[\{e}]") })
   inspect(buf, content="[a][b][c]")
